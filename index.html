@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <!-- Links to my external stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Top navigation bar -->
+        <header>
+            <div class="header-content">
+                <h1>📱 Weather App</h1>
+                <div class="search-bar">
+                    <input type="text" id="city-input" placeholder="Enter city name..." autocomplete="off">
+                    <button id="search-btn">Search</button>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!-- Loading and Error states -->
+            <div id="loading" class="hidden">Loading...</div>
+            <div id="error" class="hidden"></div>
+
+            <!-- Weather content area (hidden until data is fetched) -->
+            <section id="weather-content" class="hidden">
+                
+                <!-- Hero section showing primary weather info -->
+                <div class="hero">
+                    <div id="weather-icon" class="icon">☀️</div>
+                    <h2 id="city-name">City, Country</h2>
+                    <h3 id="temperature">--°C</h3>
+                    <p id="description">--</p>
+                </div>
+
+                <!-- Stats row for humidity, wind, and UV -->
+                <div class="stats">
+                    <div class="stat-box">
+                        <span>Humidity</span>
+                        <strong id="humidity">--%</strong>
+                    </div>
+                    <div class="stat-box">
+                        <span>Wind</span>
+                        <strong id="wind">-- km/h</strong>
+                    </div>
+                    <div class="stat-box">
+                        <span>UV Index</span>
+                        <strong id="uv-index">--</strong>
+                    </div>
+                </div>
+
+                <!-- 5-Day Forecast section -->
+                <section class="forecast">
+                    <h4>5-DAY FORECAST</h4>
+                    <div id="forecast-list">
+                        <!-- Javascript handles the 5 days forecast list -->
+                    </div>
+                </section>
+
+            </section>
+        </main>
+    </div>
+
+ 
+    <script src="script.js"></script>
+</body>
+</html>

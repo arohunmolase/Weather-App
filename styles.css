@@ -1,0 +1,185 @@
+/* Basic reset and font setup */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0e5ec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Centered layout for desktop and mobile */
+.app-container {
+    width: 100%;
+    max-width: 400px;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Header styling with dark navy color */
+header {
+    background-color: #1A3C5E;
+    color: #ffffff;
+    padding: 20px 15px;
+}
+
+.header-content h1 {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    font-weight: normal;
+}
+
+.search-bar {
+    display: flex;
+    gap: 8px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+
+/* Search button with smooth transition */
+.search-bar button {
+    padding: 10px 18px;
+    border-radius: 20px;
+    border: none;
+    background: #2E86AB;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.search-bar button:hover {
+    background: #246a87;
+    transform: scale(1.05);
+}
+
+/* Hero section with teal/blue color */
+.hero {
+    background-color: #2E86AB;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.hero .icon {
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    font-size: 1.4rem;
+    font-weight: normal;
+}
+
+.hero h3 {
+    font-size: 3.5rem;
+    margin: 10px 0;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: #e0f0ff;
+}
+
+/* Stats row */
+.stats {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 15px;
+    background: #ffffff;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.stat-box {
+    text-align: center;
+    width: 33.33%;
+    font-size: 0.85rem;
+    color: #777;
+}
+
+.stat-box strong {
+    display: block;
+    color: #333;
+    margin-top: 8px;
+    font-size: 1rem;
+}
+
+/* Forecast section */
+.forecast {
+    padding: 15px 20px;
+    background: #ffffff;
+}
+
+.forecast h4 {
+    font-size: 0.75rem;
+    color: #888;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.forecast-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 10px;
+    border-bottom: 1px solid #f4f4f4;
+    transition: all 0.2s ease;
+    border-radius: 6px;
+}
+
+.forecast-row:hover {
+    background-color: #f9f9f9;
+    transform: translateX(5px);
+}
+
+.forecast-row:last-child {
+    border-bottom: none;
+}
+
+.forecast-day { width: 40%; font-weight: bold; color: #444; }
+.forecast-icon { width: 20%; text-align: center; font-size: 1.2rem; }
+.forecast-temp { width: 40%; text-align: right; color: #666; }
+.forecast-temp strong { color: #222; }
+
+/* Utility classes */
+.hidden {
+    display: none !important;
+}
+
+#loading, #error {
+    text-align: center;
+    padding: 30px;
+    font-size: 1.1rem;
+}
+
+#error {
+    color: #d9534f;
+}
+
+/* Media Query for mobile devices */
+@media (max-width: 480px) {
+    body {
+        padding: 0;
+        align-items: flex-start;
+    }
+    
+    .app-container {
+        border-radius: 0;
+        min-height: 100vh;
+        box-shadow: none;
+    }
+}
